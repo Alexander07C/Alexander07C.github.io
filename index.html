@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es" class="" data-title-en="Dilmer Paz&#x27;s portfolio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio de Dilmer Paz</title>
+<script>document.documentElement.classList.add('js')</script>
+<meta name="claude:search" content="Portafolio personal en español e inglés de un estudiante de Ingeniería de Sistemas de Trujillo, de varias páginas. Portada a pantalla completa con una escena 3D de partículas que se transforma en esfera, nudo, cuadrícula, galaxia y el nombre, mientras se presenta. Lista de proyectos que se abren: EcoRuta (UX/UI en Figma), Ebenezer (API REST, PostgreSQL), productora de videos con IA, Nueva As Express, MOVLI, sistema hotelero y data warehouse. Diseño oscuro con acento menta y violeta.">
+<meta name="description" content="Portafolio de Dilmer Alexander Paz Carrillos: desarrollo web y móvil, UX/UI y datos. Trujillo, Perú.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-utilities.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Dilmer Paz"><span class="mark">DP</span><span>Dilmer Paz</span></a>
+    <nav aria-label="Principal">
+      <a class="n" href="index.html#proyectos" data-en="Projects">Proyectos</a>
+      <a class="n" href="index.html#habilidades" data-en="Skills">Habilidades</a>
+      <a class="n" href="index.html#formacion" data-en="Education">Formación</a>
+      <a class="n" href="index.html#contacto" data-en="Contact">Contacto</a>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+  <div class="prog-bar" aria-hidden="true"></div>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-bg" aria-hidden="true"><video data-slot muted loop playsinline preload="metadata"><source src="assets/video/hero.mp4" type="video/mp4"></video></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <aside class="portrait">
+    <div class="ring r2" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div>
+    <div class="frame"><img src="assets/img/foto.jpg" alt="Foto de Dilmer Paz" width="450" height="450" decoding="async"></div>
+    <div class="pcard d-flex flex-column gap-2">
+      <div class="d-flex align-items-center gap-2"><span class="live" aria-hidden="true"></span><span class="fw-semibold fs-5 lh-sm">Dilmer Alexander Paz</span></div>
+      <p class="m-0 role"><span data-en="Systems Eng. · UTP · Trujillo">Ing. de Sistemas · UTP · Trujillo</span></p>
+      <div class="d-flex flex-wrap gap-1 chips">
+        <span>Java</span><span>Spring Boot</span><span>Figma</span><span>Flutter</span><span>Python</span>
+      </div>
+      <div class="d-flex gap-3 mini-st">
+        <div><b>16</b><span data-en="grade avg">promedio</span></div><div><b>8.°</b><span data-en="semester">ciclo</span></div><div><b>7</b><span data-en="projects">proyectos</span></div>
+      </div>
+      <div class="d-flex flex-wrap gap-2 mb mt-1">
+        <a class="mb-a" href="https://github.com/Alexander07C" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="mb-a" href="mailto:dilmerpaz87@gmail.com"><span data-en="Email">Correo</span></a>
+        <a class="mb-a" href="#proyectos"><span data-en="Projects">Proyectos</span> ↓</a>
+      </div>
+    </div>
+  </aside>
+  <h1 class="sr">Dilmer Paz · <span data-en="Systems Engineering student">Estudiante de Ingeniería de Sistemas</span></h1>
+  <p class="nojs-name" aria-hidden="true">Dilmer Paz</p>
+  <div class="hero-ui wrap">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-en="Open to internships and junior roles">Disponible para prácticas y puestos junior</span></p>
+    <p class="cap" id="cap" aria-live="off">Hola, soy Dilmer Paz. Estudiante de Ingeniería de Sistemas en Trujillo.</p>
+    <div class="cta">
+      <a class="btn primary" href="#proyectos" data-en="See projects">Ver proyectos</a>
+      <a class="btn" href="#contacto" data-en="Get in touch">Contáctame</a>
+      <a class="btn" href="https://github.com/Alexander07C" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="hero-foot">
+      <div class="prog" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="foot-r">
+        <button class="btn ghost" id="skip" type="button" data-en="Skip intro">Saltar intro</button>
+        <button class="btn ghost" id="replay" type="button" data-en="↻ Replay">↻ Repetir</button>
+        <span class="scroll-cue" data-en="Scroll">Desliza</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div class="track"><span>Java</span><span>Spring Boot</span><span>React</span><span>JavaScript</span><span>Figma</span><span>PostgreSQL</span><span>Python</span><span>Power BI</span><span>Git</span><span>API REST</span><span>Flutter</span><span>SQL Server</span><span>Java</span><span>Spring Boot</span><span>React</span><span>JavaScript</span><span>Figma</span><span>PostgreSQL</span><span>Python</span><span>Power BI</span><span>Git</span><span>API REST</span><span>Flutter</span><span>SQL Server</span></div></div>
+
+<section class="block" id="sobre-mi">
+  <div class="wrap">
+    <p class="kicker">01 — <span data-en="About me">Sobre mí</span></p>
+    <p class="statement" data-s-es="Estudio Ingeniería de Sistemas en la UTP, con promedio 16. Me gusta llevar un proyecto de principio a fin: diseñar las pantallas, construir la aplicación y conectarla a una base de datos. Trabajo en equipo con Git y Jira, aprendo rápido y busco mi primera experiencia formal como desarrollador o en soporte TI." data-s-en="I study Systems Engineering at UTP with a grade average of 16. I like taking a project from start to finish: designing the screens, building the app and connecting it to a database. I work in teams with Git and Jira, I learn fast and I&#x27;m looking for my first formal experience as a developer or in IT support.">Estudio Ingeniería de Sistemas en la UTP, con promedio 16. Me gusta llevar un proyecto de principio a fin: diseñar las pantallas, construir la aplicación y conectarla a una base de datos. Trabajo en equipo con Git y Jira, aprendo rápido y busco mi primera experiencia formal como desarrollador o en soporte TI.</p>
+    <div class="stats4 reveal">
+      <div class="st"><b data-count="8">8</b><span data-en="semester of Systems Engineering at UTP">ciclo de Ingeniería de Sistemas en la UTP</span></div>
+      <div class="st"><b data-count="16">16</b><span data-en="grade average">promedio ponderado</span></div>
+      <div class="st"><b data-count="7">7</b><span data-en="academic, freelance and personal projects">proyectos académicos, freelance y personales</span></div>
+      <div class="st"><b data-count="4">4</b><span data-en="Cisco Networking Academy certificates">certificados de Cisco Networking Academy</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="proyectos">
+  <div class="wrap">
+    <div class="shead">
+      <p class="kicker">02 — <span data-en="Projects">Proyectos</span></p>
+      <h2 class="big"><span data-en="Projects">Proyectos</span></h2>
+      <p class="sub" data-en="Click a project to open it. Three of them have their own page with more detail.">Haz clic en un proyecto para abrirlo. Tres tienen su propia página con más detalle.</p>
+    </div>
+    <div class="plist">
+      <article class="prow reveal open" data-art="a1" data-video="ecoruta" data-no="01">
+        <button class="ph" type="button" aria-expanded="true">
+          <span class="pn">01</span>
+          <span class="pt">EcoRuta Trujillo</span>
+          <span class="pk" data-en="UX/UI · Team of 5 · 2026">UX/UI · Equipo de 5 · 2026</span>
+          <span class="pi" aria-hidden="true"></span>
+        </button>
+        <div class="pp"><div class="pin"><div class="pinn">
+          <div class="art a1"><video data-slot muted loop playsinline preload="metadata"><source src="assets/video/ecoruta.mp4" type="video/mp4"></video><div class="mini"><div class="dev"><img src="assets/img/ecoruta-2.jpg" alt=""></div><div class="dev"><img src="assets/img/ecoruta-3.jpg" alt=""></div><div class="dev"><img src="assets/img/ecoruta-4.jpg" alt=""></div></div></div>
+          <div class="body">
+            <p class="meta" data-en="Interactive mobile app prototype in Figma, UTP project">Prototipo interactivo de app móvil en Figma, proyecto de la UTP</p>
+            <ul><li data-en="Prototype of 85 screens for three roles: citizen, city hall and driver, with transitions and animations.">Prototipo de 85 pantallas para tres roles: ciudadano, municipalidad y conductor, con transiciones y animaciones.</li><li data-en="Design Thinking, Atomic Design and a design system with variables, text styles and components.">Design Thinking, Atomic Design y un sistema de diseño con variables, estilos de texto y componentes.</li><li data-en="Usability test in Maze and screen fixes based on the results.">Prueba de usabilidad en Maze y correcciones de pantallas a partir de los resultados.</li></ul>
+            <div class="tags"><span>Figma</span><span>Design Thinking</span><span>Atomic Design</span><span>Design System</span><span>Maze</span></div>
+            <div class="links"><a class="btn primary sm" target="_blank" rel="noopener" href="https://www.figma.com/proto/zNoRy7LiOdytgcjLjURH1z/Prototipo_EcoRuta?node-id=19-99&amp;p=f&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=2%3A2&amp;show-proto-sidebar=1" data-en="View prototype">Ver prototipo</a><a class="btn sm" href="ecoruta.html" data-en="Case study">Ver caso</a></div>
+          </div>
+        </div></div></div>
+      </article>
+      <article class="prow reveal" data-art="a2" data-video="ebenezer" data-no="02">
+        <button class="ph" type="button" aria-expanded="false">
+          <span class="pn">02</span>
+          <span class="pt">Ebenezer</span>
+          <span class="pk" data-en="Freelance · 2025–2026">Freelance · 2025–2026</span>
+          <span class="pi" aria-hidden="true"></span>
+        </button>
+        <div class="pp"><div class="pin"><div class="pinn">
+          <div class="art a2"><video data-slot muted loop playsinline preload="metadata"><source src="assets/video/ebenezer.mp4" type="video/mp4"></video><div class="mini web"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>ebbenecer-taller.web.app</span></div><img src="assets/img/ebenezer-1.jpg" alt=""></div></div></div>
+          <div class="body">
+            <p class="meta" data-en="Web and mobile system for an automotive electrical workshop">Sistema web y móvil para un taller de electricidad automotriz</p>
+            <ul><li data-en="Connected the mobile app, the website and the backend through a REST API, with a PostgreSQL database (Neon).">Conecté la app móvil, la web y el backend mediante una API REST, con base de datos PostgreSQL (Neon).</li><li data-en="Diagnosed a connection failure between the Android app and the server and fixed it by configuring network permissions.">Diagnostiqué una falla de conexión entre la app Android y el servidor y la resolví configurando los permisos de red.</li><li data-en="Built and delivered the APK for installation on Android devices.">Generé y entregué el APK para instalarlo en dispositivos Android.</li></ul>
+            <div class="tags"><span>API REST</span><span>PostgreSQL</span><span>Neon</span><span>Android</span></div>
+            <div class="links"><a class="btn primary sm" target="_blank" rel="noopener" href="https://ebbenecer-taller.web.app/" data-en="Open web app">Abrir la web</a><a class="btn sm" href="ebenezer.html" data-en="Case study">Ver caso</a><a class="btn sm repo" data-repo="ebenezer" target="_blank" rel="noopener" hidden data-en="View code">Ver código</a></div>
+          </div>
+        </div></div></div>
+      </article>
+      <article class="prow reveal" data-art="a7" data-video="productora" data-no="03">
+        <button class="ph" type="button" aria-expanded="false">
+          <span class="pn">03</span>
+          <span class="pt" data-en="AI video production">Productora de videos con IA</span>
+          <span class="pk" data-en="Personal project">Proyecto personal</span>
+          <span class="pi" aria-hidden="true"></span>
+        </button>
+        <div class="pp"><div class="pin"><div class="pinn">
+          <div class="art a7"><video data-slot muted loop playsinline preload="metadata"><source src="assets/video/productora.mp4" type="video/mp4"></video></div>
+          <div class="body">
+            <p class="meta" data-en="Stories with a Christian message, built with an automated pipeline">Historias con mensaje cristiano, con un pipeline automatizado</p>
+            <ul><li data-en="A Python pipeline that automates images, clips and voices from a JSON script.">Pipeline en Python que automatiza la creación de imágenes, clips y voces a partir de un guion en JSON.</li><li data-en="Assembly with ffmpeg and original music mixed under the voices.">Montaje con ffmpeg y música original mezclada bajo las voces.</li><li data-en="A fruit-character series with 3D characters and several formats for TikTok and YouTube.">Frutinovela con personajes 3D y varios formatos para TikTok y YouTube.</li></ul>
+            <div class="tags"><span>Python</span><span>Playwright</span><span>ffmpeg</span><span>IA generativa</span></div>
+            <div class="links"><a class="btn sm" href="productora.html" data-en="Case study">Ver caso</a></div>
+          </div>
+        </div></div></div>
+      </article>
+      <article class="prow reveal" data-art="a3" data-video="nueva-as" data-no="04">
+        <button class="ph" type="button" aria-expanded="false">
+          <span class="pn">04</span>
+          <span class="pt">Nueva As Express</span>
+          <span class="pk" data-en="Academic project">Proyecto académico</span>
+          <span class="pi" aria-hidden="true"></span>
+        </button>
+        <div class="pp"><div class="pin"><div class="pinn">
+          <div class="art a3"><video data-slot muted loop playsinline preload="metadata"><source src="assets/video/nueva-as.mp4" type="video/mp4"></video></div>
+          <div class="body">
+            <p class="meta" data-en="Web system for a minivan transport service">Sistema web para un servicio de transporte en minivanes</p>
+            <ul><li data-en="Built user management by role: administrator, customer and driver.">Construí la gestión de usuarios por roles: administrador, cliente y conductor.</li><li data-en="Implemented driver approvals, fares and pricing.">Implementé la aprobación de conductores, los pasajes y los precios.</li><li data-en="Developed with Java, Spring Boot and Bootstrap, working with Git branches.">Desarrollé con Java, Spring Boot y Bootstrap, trabajando con ramas en Git.</li></ul>
+            <div class="tags"><span>Java</span><span>Spring Boot</span><span>Bootstrap</span><span>Git</span></div>
+            <div class="links"><a class="btn sm repo" data-repo="nueva-as" target="_blank" rel="noopener" hidden data-en="View code">Ver código</a></div>
+          </div>
+        </div></div></div>
+      </article>
+      <article class="prow reveal" data-art="a4" data-video="movli" data-no="05">
+        <button class="ph" type="button" aria-expanded="false">
+          <span class="pn">05</span>
+          <span class="pt">MOVLI</span>
+          <span class="pk" data-en="Team project">Proyecto en equipo</span>
+          <span class="pi" aria-hidden="true"></span>
+        </button>
+        <div class="pp"><div class="pin"><div class="pinn">
+          <div class="art a4"><video data-slot muted loop playsinline preload="metadata"><source src="assets/video/movli.mp4" type="video/mp4"></video><div class="mini"><div class="dev"><img src="assets/img/movli-2.jpg" alt=""></div><div class="dev"><img src="assets/img/movli-3.jpg" alt=""></div><div class="dev"><img src="assets/img/movli-5.jpg" alt=""></div></div></div>
+          <div class="body">
+            <p class="meta" data-en="App for cultural events in Trujillo">App de eventos culturales de Trujillo</p>
+            <ul><li data-en="Version control with Git and a Kanban board in Jira to organize the team&#x27;s work.">Control de versiones con Git y tablero Kanban en Jira para organizar el trabajo del equipo.</li><li data-en="UML diagrams for system analysis and design.">Diagramas UML para el análisis y diseño del sistema.</li><li data-en="Docker and CI/CD with Jenkins, at a basic to intermediate level. The app scored 80.30/100 on the SUS usability test.">Docker y CI/CD con Jenkins, a nivel básico a intermedio. La app obtuvo 80,30/100 en la prueba de usabilidad SUS.</li></ul>
+            <div class="tags"><span>Git</span><span>Jira</span><span>UML</span><span>Docker</span><span>Jenkins</span></div>
+            <div class="links"><a class="btn primary sm" target="_blank" rel="noopener" href="https://www.figma.com/make/V2rBS18gNbWoxb99R0ML5n/User-instructions?code-node-id=0-9&amp;p=f&amp;t=BgjcHt0kvfSvGJNv-0&amp;fullscreen=1" data-en="Open the app">Abrir la app</a><a class="btn sm" href="movli.html" data-en="Case study">Ver caso</a><a class="btn sm repo" data-repo="movli" target="_blank" rel="noopener" hidden data-en="View code">Ver código</a></div>
+          </div>
+        </div></div></div>
+      </article>
+      <article class="prow reveal" data-art="a5" data-video="hotel" data-no="06">
+        <button class="ph" type="button" aria-expanded="false">
+          <span class="pn">06</span>
+          <span class="pt" data-en="Hotel management system">Sistema de gestión hotelera</span>
+          <span class="pk" data-en="Academic · 2024–2025">Académico · 2024–2025</span>
+          <span class="pi" aria-hidden="true"></span>
+        </button>
+        <div class="pp"><div class="pin"><div class="pinn">
+          <div class="art a5"><video data-slot muted loop playsinline preload="metadata"><source src="assets/video/hotel.mp4" type="video/mp4"></video></div>
+          <div class="body">
+            <p class="meta" data-en="Reservations and customers web application">Aplicación web de reservas y clientes</p>
+            <ul><li data-en="Automated reservation and customer control with a web system built on Java 21, Spring Boot, MySQL and Bootstrap.">Automaticé el control de reservas y clientes con un sistema web en Java 21, Spring Boot, MySQL y Bootstrap.</li><li data-en="Reports and SQL queries, with frontend and backend joined in a layered structure.">Reportes y consultas SQL, con frontend y backend integrados en una estructura por capas.</li></ul>
+            <div class="tags"><span>Java 21</span><span>Spring Boot</span><span>MySQL</span><span>Bootstrap</span></div>
+            <div class="links"><a class="btn sm repo" data-repo="hotel" target="_blank" rel="noopener" hidden data-en="View code">Ver código</a></div>
+          </div>
+        </div></div></div>
+      </article>
+      <article class="prow reveal" data-art="a6" data-video="bi" data-no="07">
+        <button class="ph" type="button" aria-expanded="false">
+          <span class="pn">07</span>
+          <span class="pt" data-en="Data warehouse and dashboard">Data warehouse y dashboard</span>
+          <span class="pk" data-en="Academic · Business intelligence">Académico · Inteligencia de negocios</span>
+          <span class="pi" aria-hidden="true"></span>
+        </button>
+        <div class="pp"><div class="pin"><div class="pinn">
+          <div class="art a6"><video data-slot muted loop playsinline preload="metadata"><source src="assets/video/bi.mp4" type="video/mp4"></video></div>
+          <div class="body">
+            <p class="meta" data-en="From a transactional system to management indicators">De un sistema transaccional a indicadores de gestión</p>
+            <ul><li data-en="Designed a star-schema data warehouse in SQL Server from a transactional system.">Diseñé un data warehouse en esquema estrella en SQL Server a partir de un sistema transaccional.</li><li data-en="Built an ETL process in SSIS that detects and corrects data quality problems.">Desarrollé un proceso ETL en SSIS que detecta y corrige problemas de calidad de datos.</li><li data-en="Power BI dashboard with DAX measures and a balanced scorecard with goal indicators.">Dashboard en Power BI con medidas DAX y un Balanced Scorecard con semáforo de metas.</li></ul>
+            <div class="tags"><span>SQL Server</span><span>SSIS</span><span>Power BI</span><span>DAX</span></div>
+            <div class="links"></div>
+          </div>
+        </div></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="habilidades">
+  <div class="wrap">
+    <div class="shead">
+      <p class="kicker">03 — <span data-en="Skills">Habilidades</span></p>
+      <h2 class="big"><span data-en="Skills">Habilidades</span></h2>
+    </div>
+    <div class="skills">
+      <div class="skrow reveal"><h3 data-en="Development">Desarrollo</h3><p class="sk"><span>Java</span><span>Spring Boot</span><span>JavaScript</span><span>React</span><span>HTML</span><span>CSS</span><span>Tailwind</span><span>Python</span><span>Flutter</span><span>API REST</span><span class="soft">TypeScript</span></p></div>
+      <div class="skrow reveal"><h3 data-en="Data">Datos</h3><p class="sk"><span>MySQL</span><span>PostgreSQL</span><span>SQL Server</span><span>SSIS</span><span>Power BI</span><span>DAX</span><span>Pandas</span><span>NumPy</span><span>Excel</span></p></div>
+      <div class="skrow reveal"><h3 data-en="Design">Diseño</h3><p class="sk"><span>Figma</span><span>Design Thinking</span><span>Atomic Design</span><span data-en="Prototyping">Prototipado</span><span data-en="Usability testing">Pruebas de usabilidad</span></p></div>
+      <div class="skrow reveal"><h3 data-en="Tools">Herramientas</h3><p class="sk"><span>Git</span><span>GitHub</span><span>GitHub Pages</span><span>Jira</span><span>Scrum</span><span>Kanban</span><span>Visual Studio</span><span class="soft">Docker</span><span class="soft">Jenkins</span></p></div>
+      <div class="skrow reveal"><h3 data-en="IT and security">TI y seguridad</h3><p class="sk"><span>Linux</span><span data-en="Operating system installation">Instalación de sistemas operativos</span><span data-en="Networking (Cisco)">Redes (Cisco)</span><span data-en="Cybersecurity">Ciberseguridad</span></p></div>
+      <div class="skrow reveal"><h3 data-en="Soft skills">Personales</h3><p class="sk"><span data-en="Teamwork">Trabajo en equipo</span><span data-en="Clear communication">Comunicación clara</span><span data-en="Customer service">Atención al cliente</span><span data-en="Fast learner">Aprendizaje rápido</span></p></div>
+    </div>
+    <p class="note" data-en="The dimmer ones are basics I&#x27;m still strengthening.">Las que se ven más tenues son bases que sigo fortaleciendo.</p>
+  </div>
+</section>
+
+<section class="block" id="formacion">
+  <div class="wrap">
+    <div class="shead">
+      <p class="kicker">04 — <span data-en="Education">Formación</span></p>
+      <h2 class="big"><span data-en="Education">Formación</span></h2>
+    </div>
+    <div class="erows">
+      <div class="erow reveal">
+        <span class="lbl" data-en="University">Universidad</span>
+        <div>
+          <h3>Universidad Tecnológica del Perú</h3>
+          <p class="meta" data-en="Systems and Computer Engineering · 8th semester">Ingeniería de Sistemas e Informática · 8.° ciclo</p>
+          <ul><li data-en="Grade average: 16.">Promedio ponderado: 16.</li><li data-en="Expected graduation: 2027.">Titulación prevista: 2027.</li><li data-en="Courses include databases, operating systems, web development, security, information systems design and business intelligence.">Cursos de bases de datos, sistemas operativos, desarrollo web, seguridad informática, diseño de sistemas de información e inteligencia de negocios.</li></ul>
+        </div>
+      </div>
+      <div class="erow reveal">
+        <span class="lbl" data-en="Courses and certificates">Cursos y certificados</span>
+        <div>
+          <h3 data-en="Additional training">Formación adicional</h3>
+          <ul>
+            <li data-en="Mining 4.0: Big Data, Machine Learning, Deep Learning and applied AI with Python, Pandas, NumPy and Power BI (60 hours, 2025)."><b>Minería 4.0</b>: Big Data, Machine Learning, Deep Learning e IA aplicada con Python, Pandas, NumPy y Power BI (60 h, 2025).</li>
+            <li data-en="Cybersecurity and AI: Escuela Global (400 h and 54 h with AI and ML) and CFE Focus (120 h)."><b>Ciberseguridad e IA</b>: Escuela Global (400 h y 54 h con IA y ML) y CFE Focus (120 h).</li>
+            <li data-en="Four Cisco Networking Academy certificates."><b>Cisco Networking Academy</b>: cuatro certificados.</li>
+            <li data-en="Google Cloud Digital Leader: learning path with 6 badges completed (Nov 2026), certification in progress."><b>Google Cloud Digital Leader</b>: ruta con 6 insignias completadas (nov 2026), certificación en curso.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block contact" id="contacto">
+  <div class="wrap">
+    <p class="kicker">05 — <span data-en="Contact">Contacto</span></p>
+    <h2 class="giant" data-en="Let&#x27;s talk.">Hablemos.</h2>
+    <p class="lead" data-en="I&#x27;m looking for an internship or a junior role in development or IT support. Write to me and I&#x27;ll reply as soon as I can.">Busco una práctica o un puesto junior en desarrollo o soporte TI. Escríbeme y te respondo lo antes posible.</p>
+    <a class="mail" href="mailto:dilmerpaz87@gmail.com">dilmerpaz87@gmail.com</a>
+    <div class="clinks">
+      <button class="btn" type="button" id="copy" data-en="Copy email">Copiar correo</button>
+      <a class="btn" href="https://www.linkedin.com/in/dilmer-carrillos-5831901b2" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Alexander07C" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+<div class="peek" aria-hidden="true"><video muted loop playsinline preload="none"></video><span class="pkno"></span></div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Dilmer Alexander Paz Carrillos</span>
+    <span data-en="Trujillo, Peru">Trujillo, Perú</span>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
