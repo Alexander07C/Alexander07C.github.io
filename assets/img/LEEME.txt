@@ -1,0 +1,5 @@
+Capturas (JPG, ancho 1200 px aprox.). Las paginas de proyecto buscan estos nombres;
+las que no existan simplemente no se muestran:
+  ecoruta-1.jpg ... ecoruta-4.jpg
+  ebenezer-1.jpg ... ebenezer-4.jpg
+  productora-1.jpg ... productora-4.jpg

@@ -1,0 +1,10 @@
+Pon aqui tus clips en loop (MP4, H.264, sin sonido, 5 a 10 segundos, 1 a 2 MB cada uno).
+Nombres que busca el sitio (si falta alguno, se ve el fondo de color y no se rompe nada):
+  hero.mp4       fondo de la portada (se ve suave detras de la animacion)
+  ecoruta.mp4    tarjeta y pagina de EcoRuta
+  ebenezer.mp4   tarjeta y pagina de Ebenezer
+  productora.mp4 tarjeta y pagina de la productora
+  nueva-as.mp4   tarjeta de Nueva As Express
+  movli.mp4      tarjeta de MOVLI
+  hotel.mp4      tarjeta del sistema hotelero
+  bi.mp4         tarjeta del data warehouse
