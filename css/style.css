@@ -391,3 +391,6 @@ section.block.pg{padding:clamp(40px,6vw,72px) 0}
 @media (prefers-reduced-motion:reduce){.pc,.pc.cur{transition:none}.pc .glyph svg{animation:none}.ptrack{scroll-behavior:auto}}
 .st b{font-size:clamp(34px,4.2vw,54px)!important}
 @media (max-width:700px){.pc .pno{font-size:52px}.pcv{height:200px}.ptrack{gap:14px}}
+
+/* evita scroll horizontal por full-bleed */
+html,body{overflow-x:clip}
