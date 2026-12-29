@@ -344,3 +344,10 @@ section.block.pg{padding:clamp(40px,6vw,72px) 0}
   .portrait img{object-position:50% 6%}
   .pcard{display:none!important}
 }
+
+/* escritorio: foto mas lejana (encuadre casi cuadrado) y tarjeta menos encima */
+@media (min-width:901px){
+  .portrait{aspect-ratio:1/1.02!important;width:min(27vw,calc(50vh*.98),400px)!important}
+  .portrait img{object-position:50% 0}
+  .pcard{bottom:-40%!important}
+}
