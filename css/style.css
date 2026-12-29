@@ -177,7 +177,7 @@ section.block{padding:clamp(72px,11vw,140px) 0}
 .sk span:hover{color:var(--a)}
 .sk span:not(:last-child)::after{content:"/";margin:0 .45em;color:var(--line-2);font-weight:500}
 .sk .soft{color:var(--muted)}
-.note{font:400 13px var(--mono);color:var(--muted);margin-top:16px}
+.note{margin-top:30px!important;font:400 13px var(--mono);color:var(--muted);margin-top:16px}
 @media (max-width:760px){.skrow{grid-template-columns:1fr;gap:6px}}
 
 /* Formación */
@@ -394,3 +394,60 @@ section.block.pg{padding:clamp(40px,6vw,72px) 0}
 
 /* evita scroll horizontal por full-bleed */
 html,body{overflow-x:clip}
+
+/* ===== v3: Sobre mí con ficha, carrusel a la izquierda, habilidades en tarjetas ===== */
+.about2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about2 .statement{max-width:none}
+.ficha{border:1px solid var(--line-2);border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));box-shadow:0 30px 70px -30px rgba(0,0,0,.8),0 0 0 1px rgba(93,255,201,.05) inset;overflow:hidden;position:relative}
+.ficha::after{content:"";position:absolute;inset:-1px;border-radius:20px;pointer-events:none;background:radial-gradient(420px circle at var(--mx,80%) var(--my,0%),rgba(93,255,201,.12),transparent 60%)}
+.fbar{display:flex;align-items:center;gap:7px;padding:13px 16px;border-bottom:1px solid var(--line-2);font:500 12px var(--mono);color:var(--muted)}
+.fbar i{width:10px;height:10px;border-radius:50%;background:#2a2f3d}
+.fbar i:nth-child(1){background:#ff6b6b}.fbar i:nth-child(2){background:#ffd166}.fbar i:nth-child(3){background:var(--a)}
+.fbar span{margin-left:8px}
+.flive{margin-left:auto;font:500 11px var(--mono);color:var(--a);padding:3px 10px;border-radius:99px;background:rgba(93,255,201,.1);border:1px solid rgba(93,255,201,.3);display:inline-flex;align-items:center;gap:6px}
+.flive::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--a);box-shadow:0 0 0 3px rgba(93,255,201,.2);animation:fpulse 2s infinite}
+@keyframes fpulse{50%{box-shadow:0 0 0 6px rgba(93,255,201,0)}}
+.ftabs{display:flex;gap:6px;padding:12px 14px 0}
+.ftabs button{font:500 13px var(--mono);color:var(--muted);background:none;border:1px solid transparent;border-radius:10px;padding:7px 14px;cursor:pointer;transition:.2s}
+.ftabs button:hover{color:#fff}
+.ftabs button.on{color:#06110d;background:var(--a);font-weight:600}
+.fbody{padding:8px 20px 20px;min-height:236px}
+.fp{display:none;margin:0}
+.fp.on{display:block;animation:fin .35s ease}
+@keyframes fin{from{opacity:0;transform:translateY(6px)}}
+.fp>div{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line-2);align-items:baseline}
+.fp>div:last-child{border-bottom:0}
+.fp dt{font:500 12px var(--mono);color:var(--a);text-transform:uppercase;letter-spacing:.08em}
+.fp dd{margin:0;font:500 15px/1.4 var(--display);letter-spacing:-.01em}
+@media (max-width:900px){.about2{grid-template-columns:1fr}}
+
+/* carrusel: empieza desde el borde izquierdo del contenido */
+.ptrack{padding-left:max(20px,calc(50vw - min(590px,50vw - 20px)))!important;padding-right:max(20px,calc(50vw - min(590px,50vw - 20px)))!important;scroll-padding-left:max(20px,calc(50vw - min(590px,50vw - 20px)))}
+.pc{scroll-snap-align:start!important}
+.pc,.pc.cur{opacity:1!important;transform:none!important}
+.pc:not(.cur){border-color:var(--line-2)}
+.pc .pcb{opacity:1}
+@media (hover:hover){.pc:hover{transform:translateY(-6px)!important}}
+
+/* habilidades en tarjetas */
+.skgrid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.skc{grid-column:span var(--sp,6);position:relative;padding:22px 22px 24px;border:1px solid var(--line-2);border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.012));overflow:hidden;transition:border-color .25s,transform .25s}
+.skc::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(93,255,201,.11),transparent 60%)}
+.skc:hover{border-color:rgba(93,255,201,.35);transform:translateY(-3px)}
+.skc:hover::before{opacity:1}
+.skc header{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.skc .skn{font:500 12px var(--mono);color:var(--muted)}
+.skc h3{font:600 17px var(--display);letter-spacing:-.01em;margin:0;color:#fff;padding:0;text-transform:none}
+.skc header em{margin-left:auto;font:500 11px var(--mono);font-style:normal;color:var(--a);padding:3px 9px;border-radius:99px;border:1px solid rgba(93,255,201,.3)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:9px;position:relative}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:7px 13px 7px 8px;border-radius:12px;background:rgba(255,255,255,.045);border:1px solid var(--line-2);font:500 14px/1 var(--body,Inter,sans-serif);transition:.2s;cursor:default}
+.chip:hover{border-color:var(--a);background:rgba(93,255,201,.08);transform:translateY(-2px)}
+.chip img{width:22px;height:22px;padding:3px;border-radius:7px;background:rgba(255,255,255,.92);object-fit:contain}
+.chip .dot{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,rgba(93,255,201,.28),rgba(139,123,255,.28));display:inline-block;position:relative}
+.chip .dot::after{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--a)}
+.chip.soft{border-style:dashed;color:var(--muted)}
+.chip.soft img{opacity:.6}
+@media (max-width:900px){.skc{grid-column:span 12}}
+.skills{display:none}
+.ptrack{scroll-snap-type:none!important}
+.pc.cur{border-color:var(--line-2)!important;box-shadow:none!important}
